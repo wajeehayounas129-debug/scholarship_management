@@ -1,0 +1,11 @@
+body {font-family: Arial, Helvetica, sans-serif; background:#f4f6f8; color:#222; margin:0; padding:20px;}
+.container {max-width:900px; margin:0 auto;}
+h1 {color:#1b3350;}
+.box {background:#fff; padding:16px; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,0.05); margin-bottom:12px;}
+input, textarea, select {display:block; width:100%; padding:8px; margin:8px 0; border:1px solid #ddd; border-radius:4px;}
+button {padding:8px 12px; border:none; border-radius:6px; background:#1b3350; color:#fff; cursor:pointer;}
+.table {width:100%; border-collapse:collapse; margin-top:8px;}
+.table th, .table td {padding:8px; border-bottom:1px solid #eee; text-align:left;}
+.msg {background:#e6ffed; color:#0b7a2e; padding:8px; border-radius:6px; margin-bottom:8px;}
+.err {background:#ffecec; color:#a00; padding:8px; border-radius:6px; margin-bottom:8px;}
+a {color:#1b3354;}
